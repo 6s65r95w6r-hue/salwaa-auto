@@ -9,6 +9,12 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_11_29_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Prier seul,', b: 'ou prier ensemble ?' },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« La prière en groupe est supérieure à la prière de l’individu seul de vingt-sept degrés. »', src: 'AL-BOUKHÂRÎ N° 645 · MUSLIM N° 650' },
+    { type: 'list', mode: 'check', title: 'Un dimanche bien commencé', items: [{ t: 'Rejoindre la prière à la mosquée' }, { t: 'Ou prier en famille à la maison' }, { t: 'Ne pas la repousser à plus tard' }] },
+    { type: 'big', a: 'Vingt-sept degrés', b: 'pour quelques pas.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_11_28_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Ton pouce', b: 'ne se repose jamais.' },
     { type: 'list', mode: 'rank', title: 'Ce qui bouge le plus', items: [
