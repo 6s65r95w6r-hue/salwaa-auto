@@ -9,6 +9,14 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_11_30_1: { theme: 'light', scenes: [
+    { type: 'big', a: 'Deux bienfaits', b: 'qu’on gaspille.' },
+    { type: 'phone', app: 'Instagram', prayer: 'Dhuhr', time: '12:41', caps: [
+      [0, '1. L’heure de Dhuhr arrive.'], [1.6, '2. Instagram se bloque.'],
+      [3.8, '3. Tu pries.'], [5.8, '4. Tu reprends ton écran.']] },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Deux bienfaits dont beaucoup de gens sont lésés : la santé et le temps libre. »', src: 'AL-BOUKHÂRÎ N° 6412' },
+    { type: 'big', a: 'Ton temps libre', b: 'vaut plus qu’un scroll.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_11_29_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Prier seul,', b: 'ou prier ensemble ?' },
     { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« La prière en groupe est supérieure à la prière de l’individu seul de vingt-sept degrés. »', src: 'AL-BOUKHÂRÎ N° 645 · MUSLIM N° 650' },
