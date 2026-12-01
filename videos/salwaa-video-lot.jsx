@@ -9,6 +9,12 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_01_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Tout est bien', b: 'pour le croyant.' },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Étonnante est l’affaire du croyant : tout est bien pour lui. S’il reçoit un bienfait, il remercie ; s’il subit une épreuve, il patiente. Et tout est bien pour lui. »', src: 'MUSLIM N° 2999' },
+    { type: 'list', mode: 'check', title: 'Deux réflexes à cultiver', items: [{ t: 'Remercier quand ça va bien' }, { t: 'Patienter quand c’est dur' }, { t: 'Prier avant de scroller' }] },
+    { type: 'big', a: 'Un petit effort', b: 'devient une force.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_11_30_1: { theme: 'light', scenes: [
     { type: 'big', a: 'Deux bienfaits', b: 'qu’on gaspille.' },
     { type: 'phone', app: 'Instagram', prayer: 'Dhuhr', time: '12:41', caps: [
