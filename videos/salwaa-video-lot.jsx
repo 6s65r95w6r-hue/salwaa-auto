@@ -9,6 +9,15 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_02_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Qui est toujours', b: 'à l’heure ?' },
+    { type: 'list', mode: 'rank', title: 'Le classement de la ponctualité', items: [
+      { n: '01', t: 'Le bus', s: 'Toujours en retard quand on est pressé. (exemple)' },
+      { n: '02', t: 'Nous, le matin', s: 'Encore cinq minutes… puis dix.' },
+      { n: '03', t: 'Les anges', s: 'Présents à Fajr et à Asr, chaque jour.', hi: true }] },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Des anges se succèdent parmi vous, la nuit et le jour, et se retrouvent à la prière de l’aube et à celle de l’après-midi. »', src: 'AL-BOUKHÂRÎ N° 555 · MUSLIM N° 632' },
+    { type: 'big', a: 'Sois au rendez-vous', b: 'avec eux.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_01_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Tout est bien', b: 'pour le croyant.' },
     { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Étonnante est l’affaire du croyant : tout est bien pour lui. S’il reçoit un bienfait, il remercie ; s’il subit une épreuve, il patiente. Et tout est bien pour lui. »', src: 'MUSLIM N° 2999' },
