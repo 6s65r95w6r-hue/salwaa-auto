@@ -9,6 +9,12 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_03_1: { theme: 'light', scenes: [
+    { type: 'big', a: 'Ta prochaine prière', b: 'peut effacer des fautes.' },
+    { type: 'list', mode: 'check', title: 'Trois soins à y mettre', items: [{ t: 'Des ablutions bien faites' }, { t: 'Un cœur présent, concentré' }, { t: 'Une inclinaison sans précipitation' }] },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Quand vient une prière obligatoire, le musulman qui soigne ses ablutions, son recueillement et son inclinaison y trouve l’expiation des péchés passés, hormis les grands péchés. »', src: 'MUSLIM N° 228' },
+    { type: 'big', a: 'Pose le téléphone,', b: 'prends ton temps.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_02_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Qui est toujours', b: 'à l’heure ?' },
     { type: 'list', mode: 'rank', title: 'Le classement de la ponctualité', items: [
