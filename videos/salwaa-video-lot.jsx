@@ -9,6 +9,12 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_04_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Vendredi :', b: 'les anges notent.' },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Le vendredi, les anges se tiennent à la porte de la mosquée et inscrivent les arrivants dans l’ordre. Quand l’imam sort, ils replient leurs feuillets et écoutent le rappel. »', src: 'AL-BOUKHÂRÎ N° 929 · MUSLIM N° 850' },
+    { type: 'list', mode: 'check', title: 'Pour arriver tôt', items: [{ t: 'Le ghusl dès le matin' }, { t: 'Une tenue propre déjà prête' }, { t: 'Partir avant l’imam' }, { t: 'Le téléphone en silencieux' }] },
+    { type: 'big', a: 'Ton nom sera-t-il', b: 'sur la liste ?', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_03_1: { theme: 'light', scenes: [
     { type: 'big', a: 'Ta prochaine prière', b: 'peut effacer des fautes.' },
     { type: 'list', mode: 'check', title: 'Trois soins à y mettre', items: [{ t: 'Des ablutions bien faites' }, { t: 'Un cœur présent, concentré' }, { t: 'Une inclinaison sans précipitation' }] },
