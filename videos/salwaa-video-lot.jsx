@@ -9,6 +9,13 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_05_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Chaque pas', b: 'peut compter.' },
+    { type: 'phone', app: 'TikTok', prayer: 'Dhuhr', time: '12:40', caps: [
+      [0, '1. L’heure de Dhuhr arrive.'], [1.6, '2. TikTok se bloque.'],
+      [3.8, '3. Tu vas prier.'], [5.8, '4. Tu reprends ton écran.']] },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Qui se purifie chez lui puis marche vers une mosquée pour une prière obligatoire : un pas efface une faute, l’autre l’élève d’un degré. »', src: 'MUSLIM N° 666' },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_04_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Vendredi :', b: 'les anges notent.' },
     { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Le vendredi, les anges se tiennent à la porte de la mosquée et inscrivent les arrivants dans l’ordre. Quand l’imam sort, ils replient leurs feuillets et écoutent le rappel. »', src: 'AL-BOUKHÂRÎ N° 929 · MUSLIM N° 850' },
