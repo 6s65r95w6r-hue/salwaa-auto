@@ -9,6 +9,12 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_06_1: { theme: 'light', scenes: [
+    { type: 'big', a: 'Ton téléphone est à 100 %.', b: 'Et ton cœur ?' },
+    { type: 'list', mode: 'check', title: 'Ce qu’on recharge chaque jour', items: [{ t: 'Le téléphone', s: '3 fois par jour (exemple)' }, { t: 'La batterie externe' }, { t: 'Le café du matin' }, { t: 'Le cœur', s: 'encore à 12 % ?', x: true }] },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Celui qui évoque son Seigneur et celui qui ne l’évoque pas sont comme le vivant et le mort. »', src: 'AL-BOUKHÂRÎ N° 6407' },
+    { type: 'big', a: 'Recharge-le', b: 'cinq fois par jour.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_05_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Chaque pas', b: 'peut compter.' },
     { type: 'phone', app: 'TikTok', prayer: 'Dhuhr', time: '12:40', caps: [
