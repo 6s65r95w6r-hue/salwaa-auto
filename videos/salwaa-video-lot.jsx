@@ -9,6 +9,12 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_07_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Qui t’a appris', b: 'à prier ?' },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Ordonnez à vos enfants de prier dès l’âge de sept ans. »', src: 'ABÛ DÂWÛD N° 495' },
+    { type: 'list', mode: 'check', title: 'Transmettre la prière', items: [{ t: 'Prier devant eux' }, { t: 'Les emmener avec toi' }, { t: 'Féliciter chaque effort' }, { t: 'Poser les écrans à l’heure' }] },
+    { type: 'big', a: 'Ils feront', b: 'ce qu’ils te voient faire.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_06_1: { theme: 'light', scenes: [
     { type: 'big', a: 'Ton téléphone est à 100 %.', b: 'Et ton cœur ?' },
     { type: 'list', mode: 'check', title: 'Ce qu’on recharge chaque jour', items: [{ t: 'Le téléphone', s: '3 fois par jour (exemple)' }, { t: 'La batterie externe' }, { t: 'Le café du matin' }, { t: 'Le cœur', s: 'encore à 12 % ?', x: true }] },
