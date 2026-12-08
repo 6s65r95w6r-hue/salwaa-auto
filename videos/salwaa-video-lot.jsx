@@ -9,6 +9,12 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_08_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Plus précieux', b: 'que le monde entier ?' },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Dire SubhânAllâh, al-hamdu lillâh, lâ ilâha illa-llâh et Allâhu akbar m’est plus cher que tout ce sur quoi le soleil se lève. »', src: 'MUSLIM N° 2695' },
+    { type: 'list', mode: 'check', title: 'Quand le placer ?', items: [{ t: 'Au réveil' }, { t: 'Dans les transports' }, { t: 'Dans la file d’attente' }, { t: 'Avant d’ouvrir une app' }] },
+    { type: 'big', a: 'Quatre paroles.', b: 'Quelques secondes.', gold: true },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_07_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Qui t’a appris', b: 'à prier ?' },
     { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Ordonnez à vos enfants de prier dès l’âge de sept ans. »', src: 'ABÛ DÂWÛD N° 495' },
