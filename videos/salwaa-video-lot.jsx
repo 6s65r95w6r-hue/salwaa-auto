@@ -9,6 +9,13 @@ const ease = (T, s, d, e = Easing.easeOutCubic) => animate({ from: 0, to: 1, sta
 const fade = (T, s, e, d = 0.35) => ease(T, s, d) * (1 - ease(T, e - 0.3, 0.3));
 
 const VIDEOS = {
+  d2026_12_09_1: { theme: 'dark', scenes: [
+    { type: 'big', a: 'Ton scroll', b: 'peut attendre.' },
+    { type: 'phone', app: 'Instagram', prayer: 'Dhuhr', time: '12:40', caps: [
+      [0, '1. L’heure de Dhuhr arrive.'], [1.6, '2. Instagram se bloque.'],
+      [3.8, '3. Tu vas prier.'], [5.8, '4. Tu reprends ton écran.']] },
+    { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Quand des gens se réunissent dans une maison d’Allah pour réciter le Livre et l’étudier, la sérénité descend sur eux, la miséricorde les couvre et les anges les entourent. »', src: 'MUSLIM N° 2699' },
+    { type: 'payoff', a: 'Prie d’abord.', g: 'Salwaa s’occupe du reste.' }] },
   d2026_12_08_1: { theme: 'dark', scenes: [
     { type: 'big', a: 'Plus précieux', b: 'que le monde entier ?' },
     { type: 'hadith', kicker: 'LE PROPHÈTE ﷺ A DIT', q: '« Dire SubhânAllâh, al-hamdu lillâh, lâ ilâha illa-llâh et Allâhu akbar m’est plus cher que tout ce sur quoi le soleil se lève. »', src: 'MUSLIM N° 2695' },
